@@ -4,5 +4,7 @@ Pedro Simões Pinsdorf - Nascido no Brasil, no dia 21/05/00, natural de São Pau
 Ainda não possui experiencia profissional, algumas de suas qualidades são: programação em Python, C, C++, Inglês básico, e domínio do pacote office. 
 
 Contexto de negócio do Projeto: O e-commerce, como é conhecido o comércio feito exclusivamente pela internet, surgiu como um novo padrão de consumo e com a atual pandemia do novo Coronavírus, a população se viu obrigada a mudar seus padrões, passando a comprar muito mais online do que fisicamente.
-Com base nisso veio a ideia do nosso projeto, um shopping online, onde qualquer um possa anunciar e comprar algo de forma rápida e fácil, o site vai contar também com um sistema de "boost", onde o vendedor pode pagar para seu anuncio ter mais destaque na plataforma.
+
+Com base nisso veio a ideia do nosso projeto, um shopping online, onde qualquer um possa tanto anunciar quanto comprar algo de forma rápida e fácil, o site vai contar também com um sistema de "boost", onde o vendedor pode pagar para seu anuncio ter mais destaque na plataforma.
+
 Para evitar golpes e fraudes, o site vai ter um sistema de seguro, onde o comprador paga uma taxa adicional, caso ele queira, e se por um acaso o produto enviado não for o correspondente a sua compra, ele sera reembolsado 
