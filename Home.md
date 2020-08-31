@@ -7,4 +7,4 @@ Contexto de negócio do Projeto: O e-commerce, como é conhecido o comércio fei
 
 Com base nisso veio a ideia do nosso projeto, um shopping online, onde qualquer um possa tanto anunciar quanto comprar algo de forma rápida e fácil, o site vai contar também com um sistema de "boost", onde o vendedor pode pagar para seu anuncio ter mais destaque na plataforma.
 
-Para evitar golpes e fraudes, o site vai ter um sistema de seguro, onde o comprador paga uma taxa adicional, caso ele queira, e se por um acaso o produto enviado não for o correspondente a sua compra, ele sera reembolsado 
+Para evitar golpes e fraudes, o site vai conter um sistema de seguro, onde o comprador paga uma taxa adicional, caso ele queira, e se por um acaso o produto enviado não for o correspondente a sua compra, ele o devolve e é reembolsado. 
