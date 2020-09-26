@@ -1,1 +1,0 @@
-<iframe width="345" height="500" frameborder="0" scrolling="no" src="https://onedrive.live.com/embed?resid=2E6F7C87FAB89C22%213136&authkey=%21AA4J0BFKImXdzJs&em=2&wdAllowInteractivity=False&Item='Planilha1'!A1%3AB13&wdHideGridlines=True&wdDownloadButton=True&wdInConfigurator=True"></iframe>
