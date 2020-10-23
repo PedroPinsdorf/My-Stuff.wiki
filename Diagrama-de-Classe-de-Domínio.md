@@ -1,1 +1,1 @@
-<img src="https://embed.creately.com/mVkMcOhox4A?type=svg">
+<img src="https://embed.creately.com/mVkMcOhox4A?token=VoQaNGGDO89LvzwR&type=svg">
