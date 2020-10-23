@@ -8,4 +8,4 @@ Compra: Se comporta como registro do pedido, contendo as informações convenien
 
 Intermediação: A fase de confirmação dos dados fornecido, e da transação.
 
-<img src="https://embed.creately.com/mVkMcOhox4A?token=VoQaNGGDO89LvzwR&type=svg">
+<img src="https://embed.creately.com/mVkMcOhox4A?token=9t3IZSHRybOhpPg2&type=svg">
