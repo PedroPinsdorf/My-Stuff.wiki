@@ -1,1 +1,1 @@
-http://creately.com/diagram/example/kgm688mi1
+![](https://photos.google.com/u/2/share/AF1QipOHX7spaGVnPCzCoi7qB_bqUA_nld06EHpMBNB4gGHcmIhFegQVsH5J7cSpcUci2Q/photo/AF1QipPC_enZpThgmzsZ4sjukYJRQIHA26jW3Mc1xFFd?key=OW1sNFAxTGdVMGg3MmJ6dTNsOWxTOFNqVDdoRUZ3)
