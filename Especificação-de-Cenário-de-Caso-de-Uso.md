@@ -1,9 +1,9 @@
 A especificação de Cenário de Caso de Uso do processo de compras pode ser encontrada na imagem contida do link abaixo:
 
-https://photos.app.goo.gl/QhfhKaS1QqCoNZPG8
+![b](https://github.com/PedroPinsdorf/My-Stuff/blob/master/Capturar.PNG)
 
 Segue o link para Especificação de Cenário de Caso de Uso do processo de venda:
 
-https://imgur.com/a/XbiJMVY
+![A](https://github.com/PedroPinsdorf/My-Stuff/blob/master/MOws4tx.png)
 
-*A entrega foi feita assim pois não consegui adicionar o excel na wiki do github*
+
