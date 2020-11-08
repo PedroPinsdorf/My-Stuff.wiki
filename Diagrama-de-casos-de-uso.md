@@ -5,4 +5,3 @@ O MyStuff busca atingir esse publico e possui um cenário de negócios bem simpl
 O cenário de negocio do projeto é composto principalmente por três agentes, o cliente (comprador) que no site pode navegar pelo site, colocar itens no seu carrinho e comprar, o vendedor, que no site pode anunciar seu produto e o sistema, que faz a intermediação da venda, alem de conferir os dados fornecidos pelos outros agentes.
 
 
-<img src="https://embed.creately.com/BNx2dQecOCd?token=gVhde3P0kq6TNDET&type=svg">
