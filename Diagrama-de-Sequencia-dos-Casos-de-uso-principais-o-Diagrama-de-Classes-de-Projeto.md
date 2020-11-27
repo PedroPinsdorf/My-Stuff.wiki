@@ -5,8 +5,9 @@ Diagrama de classes do processo de compra feito no starUML (ferramenta solicitad
 
 ![](https://github.com/PedroPinsdorf/My-Stuff/blob/master/Compra.PNG)
 
-Diagrama de sequência do processo de venda feito no starUML
-![](https://github.com/PedroPinsdorf/My-Stuff/blob/master/SeqVendedor.png)
+Diagrama de sequência do processo de venda feito no starUML:
 
-Diagram de classes do processo de venda feito no starUML
+![](https://github.com/PedroPinsdorf/My-Stuff/blob/master/Processo%20de%20venda.PNG)
+
+Diagrama de classes do processo de venda feito no starUML
 ![](https://github.com/PedroPinsdorf/My-Stuff/blob/master/Diagrama%20Vendedor.png)
